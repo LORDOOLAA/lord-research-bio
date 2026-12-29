@@ -4,7 +4,7 @@ Fifty-nine agent skills for a wet-lab or computational biology project, on top o
 
 It is for a bench or computational biologist: a genomics study, a single-cell atlas, a CRISPR screen, a microbiome survey, a proteomics experiment, an electrophysiology dataset. This is the deepest field layer of the eleven areas, and the section below names what it does not reach so the boundary is visible.
 
-The fifty-nine field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `5d2103f` (5d2103f352596a5cafe91886802c20c6b7b75a2b).
+The fifty-nine field skills are vendored from public repositories, unchanged, with their upstream commits in `CREDITS.md`. The lifecycle skills are the shared pipeline at core commit `15403be` (15403beb72fd8040e8bab6fa35b6fd0b1e7aa45b).
 
 ## Start
 
